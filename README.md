@@ -210,15 +210,6 @@ Food-Business-Intelligence-Analytics/
 # Dashboard Preview
 <img width="1430" height="718" alt="food_bi_dashboard png" src="https://github.com/user-attachments/assets/a8a96155-b41a-4258-9efc-0725e742a737" />
 
-
-Recommended screenshots:
-
-- Executive Dashboard
-- Revenue & Profitability Dashboard
-- Customer Analysis Dashboard
-- Product Performance Dashboard
-- Executive KPI Dashboard
-
 ---
 
 # Future Enhancements

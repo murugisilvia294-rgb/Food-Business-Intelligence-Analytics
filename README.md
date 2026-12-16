@@ -44,7 +44,7 @@ This project was designed to answer the following business questions:
 
 ## Phase 1 — Data Collection
 
-Collected transactional sales and operational data covering breakfast, lunch, and catering services.
+Compiled the business's menus, prices and orders for breakfast, lunch and catering (weekly menus, four catering price tiers and a product validation sheet), then added estimated costs to model profit.
 
 ## Phase 2 — Data Preparation
 
@@ -173,42 +173,42 @@ By integrating Power BI dashboards with Python-based analysis, business leaders 
 # Repository Structure
 
 ```
-Food-Business-Intelligence-System/
+Food-Business-Intelligence-Analytics/
 │
-├── data/
-│   ├── raw-data/
-│   └── processed-data/
+├── Excel Analysis/
+│   ├── Phase1_Product_Validation/      # Product validation workbook
+│   ├── Phase_2_Business_Scalability/   # Corporate breakfast & lunch menus (CSV)
+│   ├── Phase_3_Business_Diversity/     # Catering price tiers (CSV)
+│   └── Unified Dataset/
 │
-├── dashboards/
-│   └── Power BI Files
+├── Notebooks/
+│   ├── Phase1_Product_Validation/      # EDA notebook + charts
+│   ├── Scalability Analysis Notebook/
+│   │   ├── phase_2_breakfast_analysis/
+│   │   └── phase_2_lunch_analysis/
+│   └── phase_2_catering_analysis/
 │
-├── python/
-│   └── Analysis Notebooks
-│
-├── reports/
-│   └── Executive Summary
-│
-├── images/
-│   └── Dashboard Screenshots
-│
-├── documentation/
-│
+├── Dashboards/                         # Power BI screenshots
+├── Docs/                               # Phase summaries, architecture diagram
+├── Food Business Intelligence Dashboard.pbix
+├── Phase 1 Analysis.pbix
+├── requirements.txt
 └── README.md
 ```
 
 ---
 
+# Data Source & Limitations
+
+- **Source:** _TODO before merging — say where the data came from (e.g. "menu, pricing and order records from a small Nairobi food business, shared with permission")._
+- **Size:** a small dataset — 5 breakfast menus, 5 lunch menus, 4 catering price tiers and a product validation sheet (14 orders in total on the dashboard).
+- **Costs are estimates:** profit is modelled as price minus an estimated cost (KES 120 per breakfast, KES 150 per lunch, KES 900 per catering gig). The catering cost is the same for every group size, so the KES 9,100 → 29,100 profit range mainly reflects the price tiers. Scaling catering costs with the number of guests would make the model more realistic.
+- **Next step:** collect actual ingredient and labour costs per order and several months of order history.
+
+---
+
 # Dashboard Preview
 <img width="1430" height="718" alt="food_bi_dashboard png" src="https://github.com/user-attachments/assets/a8a96155-b41a-4258-9efc-0725e742a737" />
-
-
-Recommended screenshots:
-
-- Executive Dashboard
-- Revenue & Profitability Dashboard
-- Customer Analysis Dashboard
-- Product Performance Dashboard
-- Executive KPI Dashboard
 
 ---
 
@@ -226,7 +226,7 @@ Future iterations of this project may include:
 
 # About This Portfolio
 
-This repository is part of my Business Intelligence portfolio, where I apply Power BI, SQL, Python, and Microsoft Excel to transform raw data into actionable insights that support strategic decision-making across business, operations, sustainability, education, and public policy.
+This repository is part of my Business Intelligence portfolio, where I apply Power BI, Python and Microsoft Excel to transform raw data into actionable insights that support strategic decision-making across business, operations, sustainability, education, and public policy.
 
 My goal is to bridge the gap between data and decision-making by building analytical solutions that create measurable business value.
 
